@@ -1,0 +1,318 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#main1
+{
+    background-image: url(image/bg.jpg);
+    height: auto;
+    width: 100vw;
+    
+}
+
+
+.box {
+    height: auto;
+    width: 100%;
+    background-color: black;
+    opacity: 0.7;
+}
+
+#navOl
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    height: 13vh;
+    width: 100vw;
+    align-items: center;
+    color: white;
+    list-style-type: none;
+}
+
+#eng
+{   
+    background-color: black;
+    width: 90px; 
+    height: 30px; 
+    border-radius: 5px; 
+    border: solid rgb(255, 255, 255) 0.2px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#sign
+{   
+    background-color: rgb(163, 13, 13);
+    width: 90px; 
+    height: 30px; 
+    border-radius: 5px; 
+    border: solid rgb(163, 13, 13) 1px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.Button
+{
+    margin: 10px;
+}
+#sign:hover{
+    cursor: pointer;
+}
+#eng:hover{
+    cursor: pointer;
+}
+
+/* Main Content */
+.box1
+{
+    display: flex; align-items: center; justify-content: center;
+    height: auto;
+    width: auto;
+    color: whitesmoke;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.butt
+{
+    display: flex; align-items: center; justify-content: center;
+    background-color: white;
+    color: black;
+    margin: 10px;
+    border-radius: 5px;
+}
+
+
+input[type="email"]
+{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    height: 45px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+    border: none;
+    padding: 5px;
+    font-size: large;
+}
+::placeholder 
+    {
+       color: rgb(0, 0, 0);
+        font-weight: 520;
+    }
+
+input[type="submit"]
+{
+    background-color: rgb(163, 13, 13);
+    color: white;
+    height: 55px;
+    width: 180px;
+    border: none;
+    border-radius: 5px;
+    border: solid rgb(163, 13, 13) 1px;
+    padding: 5px;
+    font-size: x-large;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Main Container  */
+
+#MainContainer
+{
+    height: auto;
+    width: 100vw;
+    background-color: black;
+}
+
+#trendBox
+{
+    width: 80vw;
+    margin: auto;
+}
+
+.MOV
+{
+    display: flex; align-items: center; justify-content: center;
+    height: 37vh;
+    width: 185px;
+    color: black;
+    background-color: white;
+    margin: 25px;
+    border-radius: 10px;
+}
+
+.imggg
+{
+    height: 100%;
+    width: 100%;
+    border-radius: 10px;
+}
+img:hover{
+    cursor: pointer;
+
+}
+
+#more
+{
+    width: 80vw;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.num
+{
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    font-size: 6rem;
+    height: 3em;
+    font-weight: 700;
+    color: rgb(65, 65, 65);
+    color: black;
+    -webkit-text-stroke: 0.10rem rgb(255, 255, 255);
+    text-shadow: 0 0 1.9rem rgba(0, 0, 0, 0.5);
+    transform: translateX(-105px);
+}
+
+#moreReasons
+{
+    display: flex; align-items: center; justify-content: center; flex-wrap: wrap;
+    height: auto; 
+    width: auto;
+}
+
+.mor{
+    background: linear-gradient(145deg, #121738 0%, #361741 100%); 
+    color: white;   
+    height: 35vh;
+    width: 250px;
+    margin: 10px;
+    margin-top: 30px;
+    border-radius: 20px 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.mor:hover{
+    transition: transform 0.5s ease;
+    transform: scale(1.09);
+}
+
+#askedQues
+{
+    height: auto;
+    width: 80vw;
+    margin: auto;
+    margin-top: 50px;
+}
+
+
+/*  frequently asked questions drop down   */
+
+        #container 
+        {
+            width: 70vw;
+            margin: auto;
+            font-family: Arial, sans-serif;
+            font-size: x-large;
+        }
+        #container:hover {
+                transition: transform 0.5s ease;
+                transform: scale(1.02);
+
+        }
+        #container summary {
+            cursor: pointer;
+            padding: 30px;
+            border: 1px solid #2D2D2D;
+            background-color: #2D2D2D;
+            color: white;
+            list-style: none;
+            display: flex; align-items: center; justify-content: center;
+            justify-content: space-between;            
+        }
+        #container div {
+            margin-top: 1px;
+            border: 1px solid #2D2D2D;
+            background-color: #2D2D2D;
+            color: white;
+            font-size: large;
+            padding: 20px;
+        }
+        #container[open] summary {
+            background-color: #2D2D2D;
+            color: white;
+        }
+        .con {
+            margin-top: 15px;
+        }
+        #container[open] .plus 
+        {
+            transform: rotate(45deg);
+        } 
+        .plus
+        {
+            transition: transform 0.2s ease;
+        }
+
+#endding
+{
+    width: 80vw;
+    margin: auto;
+    margin-top: 50px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: large; 
+    font-weight: 500;
+}
+
+.last
+{
+    display: flex; align-items: center; justify-content: center;
+    color: black;
+    margin: 10px;
+    border-radius: 5px;
+    border: solid white 2px; 
+    background-color: transparent;
+}
+input[type="email1"]
+{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    height: 40px;
+    width: 300px;
+    border: none;
+    border-radius: 2px;
+    padding: 5px;
+    font-size: large;
+}
+
+input[type="submit1"]
+{
+    display: flex; align-items: center; justify-content: center; text-align: center; flex-wrap: wrap;
+    background-color: rgb(163, 13, 13);
+    color: white;
+    height: 42px;
+    width: 180px;
+    border: none;
+    border-radius: 5px;
+    border: solid rgb(163, 13, 13) 1px;
+    padding: 5px;
+    font-size: x-large;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.endList
+{
+    display: flex; text-align: center;
+    height: 20px;
+    width: 300px;
+    color: white;
+    font-size:small;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    list-style: none;
+}
